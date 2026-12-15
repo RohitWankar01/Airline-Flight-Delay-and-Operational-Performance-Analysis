@@ -1,5 +1,4 @@
 # ✈️ Airline Flight Delay and Operational Performance Analysis
-
 ### A SQL-Based Data Analytics Case Study
 
 ![SQL](https://img.shields.io/badge/SQL-Database%20Analysis-blue)
