@@ -16,6 +16,15 @@ The analysis explores flight schedules, departure and arrival delays, passenger 
 
 The project demonstrates the practical application of SQL in evaluating operational performance and supporting data-driven business decision-making.
 
+## Project Highlights
+
+- 90 synthetic records across 3 relational tables
+- 15 airlines and 25 airports
+- 50 flight records analyzed
+- 92% flight completion rate
+- 10 SQL business questions solved
+- Flight delay, occupancy and revenue analysis
+
 ## 2. Business Objectives
 
 - Analyze flight departure and arrival delay patterns.
