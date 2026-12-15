@@ -1,4 +1,4 @@
-# Airline Flight Delay and Operational Performance Analysis
+# ✈️ Airline Flight Delay and Operational Performance Analysis
 
 ### A SQL-Based Data Analytics Case Study
 
